@@ -14,5 +14,5 @@ for (int i;i=0;i<=4;i++) {
   cout<<makanan[i]<<"...................."<<hargaMa[i]<<"K"<<endl;
 }
   
-  
+  return 0;
 }
