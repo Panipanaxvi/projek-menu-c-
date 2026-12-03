@@ -9,15 +9,32 @@ string minuman[4]={"Café au Lait","Chocolat Chaud","Citronnade & Citron Pressé
 int hargaMi[4]={75,85,95,75};
 cout<<"La Maison Doree Menu's"<<endl;
 cout<<"   "<<endl;
-  cout<<"==================Makanan==============="<<endl;
+  cout<<"==================Makanan================"<<endl;
 for (int i=0;i<4;i++) {
-  cout<<makanan[i]<<"...................."<<hargaMa[i]<<"K"<<endl;
+  cout<<i+1<<". "<<makanan[i]<<"...................."<<hargaMa[i]<<"K"<<endl;
 }
 cout<<"    "<<endl;
 cout<<"==================Minuman================="<<endl;
 for(int i=0;i<4;i++) {
-    cout<<minuman[i]<<"...................."<<hargaMi[i]<<"K"<<endl;
+    cout<<i+1<<". "<<minuman[i]<<"...................."<<hargaMi[i]<<"K"<<endl;
 }
-  
+  string tekan;
+  int pilih, jumlah;
+  cout<<"  "<<endl;
+  cout<<"Pilih menu berdasarkan nomor!"<<endl;
+  cin>>pilih;
+  do{
+    if(pilih==0){
+        break;
+    }
+    else{
+    
+        cout<<makanan[pilih-1]<<endl;
+        cout<<"ingin pilih menu lain?"<<endl;
+        cin>>tekan;
+
+    }
+    
+  }while(tekan == "y"  && tekan== "Y");
   return 0;
 }
