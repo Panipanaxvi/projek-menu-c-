@@ -16,8 +16,9 @@ for (int i=0;i<4;i++) {
 cout<<"    "<<endl;
 cout<<"========================================="<<endl;
 
-int pilihan, total, jumlah;
+int pilihan, total, jumlah, totalfix;
 char lagi;
+totalfix=0;
 total= 0;
 do {
 
@@ -44,5 +45,14 @@ do {
 
      
 } while (lagi == 'y' || lagi == 'Y');
+
+if(total >= 500){
+    cout<<"Pembelian mu di atas 500k! Kamu dapat diskon 5%."<<endl;
+    totalfix=total - (total * 0.05);
+    cout<<totalfix<<endl;
+}
+else if{
+    
+}
 return 0;
     }
