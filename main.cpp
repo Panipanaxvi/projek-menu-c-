@@ -27,7 +27,7 @@ do {
     cout<<"Pilih menu(1-4)"<<endl;
     cin>>pilihan;
      if (pilihan == 0) {
-            break; // langsung keluar
+            break; 
         }
 
         cout << "Jumlah: ";
