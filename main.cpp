@@ -81,4 +81,7 @@ cout << "Total bayar     : " << totalfix << "K" << endl;
 cout << "=========================================" << endl;
 cout << "                Bon appétit!          " << endl;
 cout << "=========================================" << endl;
+
+  return 0;
     }
+
