@@ -13,7 +13,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Compile C++
-        run: g++ maincpp -o kasir.exe
+        run: g++ main.cpp -o kasir.exe
 
       - name: Upload EXE
         uses: actions/upload-artifact@v4
