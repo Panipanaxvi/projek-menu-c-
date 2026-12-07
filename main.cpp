@@ -4,7 +4,8 @@ using namespace std;
 
 int main() {
 
-string makanan[4]={"Ratatouille Provençale","Bisque de homard","Soupe à l'oignon gratinée","Crème brûlée aux fruits rouge"};
+// Nama menu
+string makanan[4]={"Ratatouille Provencale","Bisque de homard","Soupe a l'oignon gratinee","Creme brulee aux fruits rouge"};
 int harga[4]={150,220,180,130};
 int pesanan[4]={0,0,0,0};
 cout<<"                    La Maison Doree Menu's"<<endl;
@@ -24,6 +25,7 @@ totalfix=0;
 total= 0;
 do {
 
+  // pilih menu
     cout<<"Pilih menu(1-4)"<<endl;
     cin>>pilihan;
      if (pilihan == 0) {
@@ -41,14 +43,14 @@ do {
         } else {
             cout << "Pilihan ga ada!" << endl;
         }
-
+// memesan ulang
         cout << "Total sementara : " << total << "K" << endl;
         cout << "Mau pesan lagi? (y/n): ";
         cin >> lagi;
 
      
 } while (lagi == 'y' || lagi == 'Y');
-
+// diskon
 if(total >= 1000){
     cout<<"Pembelian di atas 1000K! Kamu dapat diskon 10%."<<endl;
     totalfix = total - (total * 0.10);
@@ -61,11 +63,15 @@ else {
     cout<<"Tidak ada diskon yang tersedia dalam pembelian mu."<<endl;
     totalfix = total;
 }
+
+  //nota
 cout<<"Mencetak nota.."<<endl;
 cout<<"                    "<<endl;
 cout<<"========================================="<<endl;
 cout<<"          La Maison Doore"<<endl;
 cout<<"_________________________________________"<<endl;
+
+  //jumlah pesanan yang di beli
 for (int i = 0; i < 4; i++) {
     if (pesanan[i] > 0) {
         cout << makanan[i] << endl;
@@ -73,7 +79,6 @@ for (int i = 0; i < 4; i++) {
              << pesanan[i] * harga[i] << "K" << endl;
     }
 }
-
 cout << "-----------------------------------------" << endl;
 cout << "Total pembelian : " << total << "K" << endl;
 cout << "Diskon          : " << total - totalfix << "K" << endl;
