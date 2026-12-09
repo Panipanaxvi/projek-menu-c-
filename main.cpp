@@ -43,15 +43,7 @@ do {
         } else {
             cout << "Pilihan ga ada!" << endl;
         }
-// memesan ulang
-        cout << "Total sementara : " << total << "K" << endl;
-        cout << "Mau pesan lagi? (y/n): ";
-        cin >> lagi;
-
-     
-} while (lagi == 'y' || lagi == 'Y');
-// diskon
-if(total >= 1000){
+  if(total >= 1000){
     cout<<"Pembelian di atas 1000K! Kamu dapat diskon 10%."<<endl;
     totalfix = total - (total * 0.10);
 }
@@ -60,9 +52,18 @@ else if(total >= 500){
     totalfix = total - (total * 0.05);
 }
 else {
-    cout<<"Tidak ada diskon yang tersedia dalam pembelian mu."<<endl;
+    cout<<"Tidak ada diskon yang tersedia dalam pembelian mu. tambah pembelian untuk mendapat diskon"<<endl;
     totalfix = total;
 }
+// memesan ulang
+        cout << "Total sementara : " << total << "K" << endl;
+        cout << "Mau pesan lagi? (y/n): ";
+        cin >> lagi;
+
+     
+} while (lagi == 'y' || lagi == 'Y');
+// diskon
+
 
   //nota
 cout<<"Mencetak nota.."<<endl;
