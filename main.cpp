@@ -97,7 +97,7 @@ cout << "Total pembelian : " << total << "K" << endl;
 cout << "Diskon          : " << total - totalfix << "K" << endl;
 cout << "Total bayar     : " << totalfix << "K" << endl;
 cout << "=========================================" << endl;
-cout << "                Bon appétit!          " << endl;
+cout << "                Bon appetit!          " << endl;
 cout << "=========================================" << endl;
 cout << "\nTekan Enter untuk keluar...";
 cin.ignore();
