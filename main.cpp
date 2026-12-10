@@ -99,5 +99,7 @@ cout << "Total bayar     : " << totalfix << "K" << endl;
 cout << "=========================================" << endl;
 cout << "                Bon appétit!          " << endl;
 cout << "=========================================" << endl;
-
+cout << "\nTekan Enter untuk keluar...";
+cin.ignore();
+cin.get();
   return 0;}
