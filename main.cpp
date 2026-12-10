@@ -8,7 +8,7 @@ int main() {
 string makanan[4]={"Ratatouille Provencale","Bisque de homard","Soupe a l'oignon gratinee","Creme brulee aux fruits rouge"};
 int harga[4]={150,220,180,130};
 int pesanan[4]={0,0,0,0};
-cout<<"                    La Maison Doree Menu's"<<endl;
+cout<<"                    La Maison Doree Menu's (Halal foods)"<<endl;
 cout<<"   "<<endl;
   cout<<"==================Makanan================"<<endl;
   cout<<"  "<<endl;
@@ -19,7 +19,8 @@ cout<<"    "<<endl;
 cout<<"========================================="<<endl;
 
 
-int pilihan, total, jumlah, totalfix;
+int pilihan, total, jumlah;
+double totalfix;
 char lagi;
 totalfix=0;
 total= 0;
@@ -31,6 +32,10 @@ do {
      if (pilihan == 0) {
             break; 
         }
+    if (pilihan > 4){
+        cout<<"Pilihan gaada."<<endl;
+        continue;
+    }
 
         cout << "Jumlah: ";
         cin >> jumlah;
@@ -40,9 +45,7 @@ do {
             pesanan[pilihan - 1] += jumlah;
             cout << "Menu yang di pilih : " << makanan[pilihan - 1] << endl;
         
-        } else {
-            cout << "Pilihan ga ada!" << endl;
-        }
+        } 
   if(total >= 1000){
     cout<<"Pembelian di atas 1000K! Kamu dapat diskon 10%."<<endl;
     totalfix = total - (total * 0.10);
@@ -52,15 +55,23 @@ else if(total >= 500){
     totalfix = total - (total * 0.05);
 }
 else {
-    cout<<"Tidak ada diskon yang tersedia dalam pembelian mu. tambah pembelian untuk mendapat diskon"<<endl;
+    cout<<"Tidak ada diskon yang tersedia dalam pembelian mu. tambah pembelian sebesar "<<500 - total<<" untuk mendapat minimal diskon 5%!"<<endl;
     totalfix = total;
 }
 // memesan ulang
         cout << "Total sementara : " << total << "K" << endl;
+        
+     do {   
         cout << "Mau pesan lagi? (y/n): ";
         cin >> lagi;
 
      
+ if (lagi != 'y' && lagi != 'Y' && lagi != 'n' && lagi != 'N') {
+        cout << "Pilih antara y/n!" << endl;
+    
+ }
+ } while (lagi != 'y' && lagi != 'Y' && lagi != 'n' && lagi != 'N');
+
 } while (lagi == 'y' || lagi == 'Y');
 // diskon
 
@@ -90,4 +101,3 @@ cout << "=========================================" << endl;
 
   return 0;
     }
-
